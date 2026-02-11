@@ -6,12 +6,12 @@ app=Flask(__name__)
 CORS(app)
 
 ##Suma
-@app.route("/suma/<float:numero1>/<float:numero2>")
-@app.route("/suma/<int:numero1>/<int:numero2>")
-@app.route("/suma/<int:numero1>/<float:numero2>")
-@app.route("/suma/<float:numero1>/<int:numero2>")
-def suma(numero1=0,numero2=0):
-    ##return f"<h1>El resultado es: {Resultado}</h1> <hr>"
+@app.route("/")
+@app.route("/<float:numero1>/<float:numero2>")
+@app.route("/<int:numero1>/<int:numero2>")
+@app.route("/<int:numero1>/<float:numero2>")
+@app.route("/<float:numero1>/<int:numero2>")
+def suma (numero1=0,numero2=0):
     resultado=numero1+numero2
     data={
         "Resultado": resultado,
